@@ -1,5 +1,5 @@
 Opening ID,Type,Schedule tag on drawing,Wall ID,Wall thickness (mm),Opening width (mm),Orientation
-D1,Door,D2,-,not on a detected wall,950,Vertical
+D1,Door,D2,WL12,250,950,Vertical
 D2,Door,D5,WL07,125,675,Horizontal
 D3,Door,D5,WL06,125,675,Vertical
 D4,Door,D3,WL16,125,950,Vertical
@@ -14,11 +14,11 @@ D12,Door,D2,WL45,250,950,Vertical
 W1,Window,W3,WL01,250,1500,Horizontal
 W2,Window,V1,WL01,250,775,Horizontal
 W3,Window,V1,WL09,250,925,Vertical
-W4,Window,KW1,WL13,250,1150,Vertical
-W5,Window,W4,WL12,250,1275,Vertical
+W4,Window,KW1,WL12,250,1150,Vertical
+W5,Window,W4,WL13,250,1275,Vertical
 W6,Window,W3,WL14,250,1875,Horizontal
-W7,Window,SW,WL13,250,2650,Vertical
-W8,Window,W4,WL12,250,1025,Vertical
+W7,Window,SW,WL12,250,2650,Vertical
+W8,Window,W4,WL13,250,1025,Vertical
 W9,Window,W5,WL22,250,850,Vertical
 W10,Window,KW,WL19,250,1750,Vertical
 W11,Window,W5,WL22,250,850,Vertical

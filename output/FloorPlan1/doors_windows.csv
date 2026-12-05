@@ -37,7 +37,7 @@ W8,Window,W1,WL08,250,1800,Horizontal
 W9,Window,V2,WL23,250,2100,Vertical
 W10,Window,KW,WL26,250,1800,Vertical
 W11,Window,V1,WL23,250,600,Vertical
-W12,Window,,WL23,250,2525,Vertical
+W12,Window,RJ1,WL23,250,2525,Vertical
 W13,Window,W1,WL50,250,2525,Vertical
 W14,Window,W2,WL48,250,1350,Vertical
 W15,Window,W1,WL50,250,1800,Vertical

@@ -5,22 +5,22 @@ WL03,250,1200,Horizontal,off-grid,,,0
 WL04,125,2085,Vertical,off-grid,,,0
 WL05,125,375,Horizontal,off-grid,,,0
 WL06,125,1580,Vertical,off-grid,D3,,675
-WL07,125,1280,Horizontal,off-grid,D2,,680
+WL07,125,1280,Horizontal,off-grid,D2,,675
 WL08,250,3125,Vertical,E,,,0
-WL09,250,2920,Vertical,G,,W3,920
+WL09,250,2920,Vertical,G,,W3,925
 WL10,125,2250,Horizontal,off-grid,,,0
 WL11,125,600,Horizontal,off-grid,,,0
-WL12,250,5775,Vertical,H,,"W8, W5",2305
-WL13,250,4475,Vertical,A,,"W4, W7",3800
+WL12,250,5775,Vertical,A,D1,"W4, W7",4750
+WL13,250,5775,Vertical,H,,"W8, W5",2300
 WL14,250,7400,Horizontal,3,,W6,1875
 WL15,250,2400,Vertical,A,,,0
-WL16,125,2305,Vertical,G,D4,,955
+WL16,125,2305,Vertical,G,D4,,950
 WL17,125,3650,Horizontal,4,,,0
 WL18,125,3575,Horizontal,4,,,0
 WL19,250,6025,Vertical,A,,W10,1750
 WL20,125,1000,Vertical,D,,,0
-WL21,125,3400,Vertical,G,D5,,955
-WL22,250,3175,Vertical,H,,"W11, W9",1705
+WL21,125,3400,Vertical,G,D5,,950
+WL22,250,3175,Vertical,H,,"W11, W9",1700
 WL23,125,1000,Vertical,D,,,0
 WL24,125,3650,Horizontal,5,,,0
 WL25,125,2410,Horizontal,5,,,0
@@ -30,18 +30,18 @@ WL28,125,375,Horizontal,off-grid,,,0
 WL29,125,375,Horizontal,off-grid,,,0
 WL30,250,3850,Vertical,A,,W13,2350
 WL31,125,3950,Vertical,D,,,0
-WL32,125,3705,Vertical,F,D8,,680
-WL33,125,3840,Vertical,off-grid,D6,,690
+WL32,125,3705,Vertical,F,D8,,675
+WL33,125,3840,Vertical,off-grid,D6,,700
 WL34,125,3775,Horizontal,off-grid,,,0
-WL35,250,3450,Vertical,H,D7,W12,1545
+WL35,250,3450,Vertical,H,D7,W12,1550
 WL36,250,1375,Horizontal,6,,,0
-WL37,125,3525,Horizontal,6,D10,,955
-WL38,250,3825,Horizontal,6,D11,W14,2590
+WL37,125,3525,Horizontal,6,D10,,950
+WL38,250,3825,Horizontal,6,D11,W14,2600
 WL39,250,695,Vertical,off-grid,,,0
 WL40,250,3550,Horizontal,6,,"W15, W16",2450
 WL41,250,1650,Vertical,off-grid,,W17,600
 WL42,250,1350,Horizontal,off-grid,,,0
 WL43,250,1375,Horizontal,off-grid,,,0
-WL44,250,3880,Vertical,A,D9,,680
-WL45,250,4075,Vertical,D,D12,,955
-WL46,250,3525,Horizontal,7,,W18,2105
+WL44,250,3880,Vertical,A,D9,,675
+WL45,250,4075,Vertical,D,D12,,950
+WL46,250,3525,Horizontal,7,,W18,2100

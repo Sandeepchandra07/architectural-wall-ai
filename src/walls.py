@@ -520,8 +520,12 @@ def _attach_loose_doors(walls, doors, inspector):
             along = max(d.start - w.end, w.start - d.end, 0)
             if along > 400 / scale:
                 continue
-            if along > 0 and inspector.column_between(w.orient, w.center, min(w.end, d.start), max(w.start, d.end)):
-                continue
+            # a column in the gap between wall and door separates them
+            # (a column at the door's far jamb does not)
+            if along > 0:
+                gap = (w.end, d.start) if d.start >= w.end else (d.end, w.start)
+                if inspector.column_between(w.orient, w.center, *gap):
+                    continue
             score = along + across
             if best is None or score < best[0]:
                 best = (score, w)

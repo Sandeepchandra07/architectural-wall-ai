@@ -9,7 +9,7 @@ import math
 import re
 
 DOOR_TAG = re.compile(r"^(D\d+'?|MD|SD\d*|TD|CG)$")
-WINDOW_TAG = re.compile(r"^(W\d+|V\d+|KW\d*|SW\d*)$")
+WINDOW_TAG = re.compile(r"^(W\d+|V\d+|KW\d*|SW\d*|RJ\d*)$")  # RJ = jaali opening
 
 
 def _tag_spans(plan):

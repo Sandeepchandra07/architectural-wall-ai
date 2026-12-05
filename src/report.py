@@ -58,7 +58,7 @@ def walls_table(plan, walls, scale):
             "Grid line": w.grid or "off-grid",
             "Doors on wall": ", ".join(doors),
             "Windows on wall": ", ".join(wins),
-            "Openings width total (mm)": sum(mm(o.end - o.start, scale) for o in w.openings),
+            "Openings width total (mm)": sum(mm(o.end - o.start, scale, step=25) for o in w.openings),
         })
     return pd.DataFrame(rows)
 
