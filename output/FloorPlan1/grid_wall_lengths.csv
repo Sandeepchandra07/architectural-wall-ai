@@ -1,0 +1,18 @@
+Grid line,Type,No. of walls,Wall IDs,Total wall length (mm)
+1,Numbered,6,"WL02, WL04, WL05, WL06, WL07, WL08",30960
+2,Numbered,7,"WL27, WL29, WL30, WL31, WL33, WL34, WL36",26125
+3,Numbered,7,"WL38, WL40, WL41, WL42, WL43, WL44, WL45",22850
+4,Numbered,9,"WL66, WL67, WL68, WL69, WL70, WL71, WL72, WL73, WL74",34770
+A,Alphabetical,2,"WL23, WL48",9980
+B,Alphabetical,2,"WL17, WL53",10405
+C,Alphabetical,1,WL54,5500
+D,Alphabetical,2,"WL18, WL55",11000
+E,Alphabetical,2,"WL19, WL56",10485
+F,Alphabetical,2,"WL20, WL57",11260
+G,Alphabetical,2,"WL21, WL58",11000
+H,Alphabetical,3,"WL22, WL37, WL59",13400
+I,Alphabetical,1,WL12,1895
+J,Alphabetical,2,"WL26, WL50",16060
+TOTAL - numbered grid lines,Numbered,,,114705
+TOTAL - alphabetical grid lines,Alphabetical,,,100985
+Walls not on a grid line,Off-grid,26,"WL01, WL03, WL09, WL10, WL11, WL13, WL14, WL15, WL16, WL24, WL25, WL28, WL32, WL35, WL39, WL46, WL47, WL49, WL51, WL52, WL60, WL61, WL62, WL63, WL64, WL65",50575

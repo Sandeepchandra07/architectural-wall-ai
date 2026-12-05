@@ -1,0 +1,31 @@
+Opening ID,Type,Schedule tag on drawing,Wall ID,Wall thickness (mm),Opening width (mm),Orientation
+D1,Door,D2,-,not on a detected wall,950,Vertical
+D2,Door,D5,WL07,125,675,Horizontal
+D3,Door,D5,WL06,125,675,Vertical
+D4,Door,D3,WL16,125,950,Vertical
+D5,Door,D3,WL21,125,950,Vertical
+D6,Door,D5,WL33,125,700,Vertical
+D7,Door,D4,WL35,250,825,Vertical
+D8,Door,D5,WL32,125,675,Vertical
+D9,Door,D5,WL44,250,675,Vertical
+D10,Door,D3,WL37,125,950,Horizontal
+D11,Door (double leaf),D1,WL38,250,1100,Horizontal
+D12,Door,D2,WL45,250,950,Vertical
+W1,Window,W3,WL01,250,1500,Horizontal
+W2,Window,V1,WL01,250,775,Horizontal
+W3,Window,V1,WL09,250,925,Vertical
+W4,Window,KW1,WL13,250,1150,Vertical
+W5,Window,W4,WL12,250,1275,Vertical
+W6,Window,W3,WL14,250,1875,Horizontal
+W7,Window,SW,WL13,250,2650,Vertical
+W8,Window,W4,WL12,250,1025,Vertical
+W9,Window,W5,WL22,250,850,Vertical
+W10,Window,KW,WL19,250,1750,Vertical
+W11,Window,W5,WL22,250,850,Vertical
+W12,Window,V1,WL35,250,725,Vertical
+W13,Window,W1,WL30,250,2350,Vertical
+W14,Window,W3,WL38,250,1500,Horizontal
+W15,Window,V1,WL40,250,600,Horizontal
+W16,Window,W3,WL40,250,1850,Horizontal
+W17,Window,V1,WL41,250,600,Vertical
+W18,Window,W1,WL46,250,2100,Horizontal

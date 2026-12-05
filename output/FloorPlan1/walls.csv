@@ -1,0 +1,75 @@
+Wall ID,Thickness (mm),Length incl. openings (mm),Orientation,Grid line,Doors on wall,Windows on wall,Openings width total (mm)
+WL01,125,475,Vertical,off-grid,,,0
+WL02,250,9030,Horizontal,1,"D1, D2","W1, W2",5605
+WL03,125,1670,Horizontal,off-grid,,,0
+WL04,250,3730,Horizontal,1,,W3,2675
+WL05,250,3650,Horizontal,1,,W4,1800
+WL06,250,3650,Horizontal,1,,"W5, W6",2520
+WL07,250,3475,Horizontal,1,D3,W7,3070
+WL08,250,7425,Horizontal,1,D4,W8,3005
+WL09,125,1355,Horizontal,off-grid,,,0
+WL10,125,2750,Vertical,off-grid,"D5, D8",,1490
+WL11,125,2100,Vertical,off-grid,D6,,755
+WL12,125,1895,Vertical,I,D7,,900
+WL13,125,1510,Horizontal,off-grid,,,0
+WL14,125,3780,Horizontal,off-grid,,,0
+WL15,125,2530,Horizontal,off-grid,,,0
+WL16,125,5500,Vertical,off-grid,,,0
+WL17,125,4905,Vertical,B,,,0
+WL18,125,5500,Vertical,D,,,0
+WL19,250,5630,Vertical,E,,,0
+WL20,250,5630,Vertical,F,,,0
+WL21,125,5500,Vertical,G,,,0
+WL22,125,5500,Vertical,H,,,0
+WL23,250,7680,Vertical,A,,"W11, W9, W12",5230
+WL24,125,1370,Horizontal,off-grid,,,0
+WL25,125,2450,Vertical,off-grid,,,0
+WL26,250,8030,Vertical,J,,W10,1805
+WL27,125,4050,Horizontal,2,"D9, D10",,2100
+WL28,125,825,Vertical,off-grid,,,0
+WL29,125,7500,Horizontal,2,D11,,1050
+WL30,125,3650,Horizontal,2,D12,,1050
+WL31,125,3650,Horizontal,2,D13,,1050
+WL32,125,595,Vertical,off-grid,,,0
+WL33,125,3645,Horizontal,2,,,0
+WL34,125,1805,Horizontal,2,,,0
+WL35,125,1730,Horizontal,off-grid,,,0
+WL36,125,1825,Horizontal,2,,,0
+WL37,125,2400,Vertical,H,D14,,1500
+WL38,125,3755,Horizontal,3,D15,,900
+WL39,125,595,Vertical,off-grid,,,0
+WL40,125,3645,Horizontal,3,D16,,1050
+WL41,125,3650,Horizontal,3,D17,,1050
+WL42,125,3900,Horizontal,3,,,0
+WL43,250,605,Horizontal,3,,,0
+WL44,125,3650,Horizontal,3,D18,,1050
+WL45,125,3645,Horizontal,3,D19,,1050
+WL46,125,1500,Horizontal,off-grid,,,0
+WL47,250,605,Horizontal,off-grid,,,0
+WL48,250,2300,Vertical,A,,W14,1345
+WL49,125,1625,Horizontal,off-grid,,,0
+WL50,250,8030,Vertical,J,,"W15, W13",4335
+WL51,125,5500,Vertical,off-grid,"D22, D24",,1490
+WL52,125,1625,Horizontal,off-grid,,,0
+WL53,125,5500,Vertical,B,,,0
+WL54,125,5500,Vertical,C,,,0
+WL55,125,5500,Vertical,D,,,0
+WL56,125,4855,Vertical,E,D20,,1050
+WL57,250,5630,Vertical,F,,,0
+WL58,125,5500,Vertical,G,,,0
+WL59,125,5500,Vertical,H,,,0
+WL60,125,1505,Horizontal,off-grid,,,0
+WL61,125,2975,Vertical,off-grid,"D23, D21",,1490
+WL62,125,1500,Horizontal,off-grid,,,0
+WL63,125,1500,Horizontal,off-grid,,,0
+WL64,125,1505,Horizontal,off-grid,,,0
+WL65,125,1500,Vertical,off-grid,D25,,755
+WL66,250,5380,Horizontal,4,D26,W16,2075
+WL67,250,3645,Horizontal,4,,W17,1805
+WL68,250,3650,Horizontal,4,,W18,1800
+WL69,250,3775,Horizontal,4,,"W19, W20",2410
+WL70,250,3900,Horizontal,4,D27,,2405
+WL71,250,3650,Horizontal,4,,W21,1800
+WL72,250,3645,Horizontal,4,,W22,1805
+WL73,250,3650,Horizontal,4,,W23,2635
+WL74,250,3475,Horizontal,4,,W24,2640

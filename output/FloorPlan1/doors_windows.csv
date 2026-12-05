@@ -1,0 +1,52 @@
+Opening ID,Type,Schedule tag on drawing,Wall ID,Wall thickness (mm),Opening width (mm),Orientation
+D1,Door,D3',WL02,250,1050,Horizontal
+D2,Door,SD1,WL02,250,1050,Horizontal
+D3,Door,D3',WL07,250,1050,Horizontal
+D4,Door (double leaf),D2,WL08,250,1200,Horizontal
+D5,Door,D5,WL10,125,750,Vertical
+D6,Door,D5,WL11,125,750,Vertical
+D7,Door,D4,WL12,125,900,Vertical
+D8,Door,D5,WL10,125,750,Vertical
+D9,Door,TD,WL27,125,1050,Horizontal
+D10,Door,D3,WL27,125,1050,Horizontal
+D11,Door,D3,WL29,125,1050,Horizontal
+D12,Door,D3,WL30,125,1050,Horizontal
+D13,Door,D3,WL31,125,1050,Horizontal
+D14,Door (double leaf),D1,WL37,125,1500,Vertical
+D15,Door,D4,WL38,125,900,Horizontal
+D16,Door,D3,WL40,125,1050,Horizontal
+D17,Door,D3,WL41,125,1050,Horizontal
+D18,Door,D3,WL44,125,1050,Horizontal
+D19,Door,D3,WL45,125,1050,Horizontal
+D20,Door,D3,WL56,125,1050,Vertical
+D21,Door,D5,WL61,125,750,Vertical
+D22,Door,D5,WL51,125,750,Vertical
+D23,Door,D5,WL61,125,750,Vertical
+D24,Door,D5,WL51,125,750,Vertical
+D25,Door,D5,WL65,125,750,Vertical
+D26,Door,SD1,WL66,250,1175,Horizontal
+D27,Door (double leaf),CG,WL70,250,2400,Horizontal
+W1,Window,W2,WL02,250,900,Horizontal
+W2,Window,W1,WL02,250,2600,Horizontal
+W3,Window,W1,WL04,250,2675,Horizontal
+W4,Window,W1,WL05,250,1800,Horizontal
+W5,Window,V1,WL06,250,600,Horizontal
+W6,Window,W1,WL06,250,1925,Horizontal
+W7,Window,W1,WL07,250,2025,Horizontal
+W8,Window,W1,WL08,250,1800,Horizontal
+W9,Window,V2,WL23,250,2100,Vertical
+W10,Window,KW,WL26,250,1800,Vertical
+W11,Window,V1,WL23,250,600,Vertical
+W12,Window,,WL23,250,2525,Vertical
+W13,Window,W1,WL50,250,2525,Vertical
+W14,Window,W2,WL48,250,1350,Vertical
+W15,Window,W1,WL50,250,1800,Vertical
+W16,Window,W2,WL66,250,900,Horizontal
+W17,Window,W1,WL67,250,1800,Horizontal
+W18,Window,W1,WL68,250,1800,Horizontal
+W19,Window,V1,WL69,250,600,Horizontal
+W20,Window,W1,WL69,250,1800,Horizontal
+W21,Window,W1,WL71,250,1800,Horizontal
+W22,Window,W1,WL72,250,1800,Horizontal
+W23,Window,W1,WL73,250,2625,Horizontal
+W24,Window,W1,WL74,250,2650,Horizontal

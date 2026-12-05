@@ -1,0 +1,19 @@
+Grid line,Type,No. of walls,Wall IDs,Total wall length (mm)
+1,Numbered,2,"WL01, WL02",9175
+2,Numbered,0,,0
+3,Numbered,1,WL14,7400
+4,Numbered,2,"WL17, WL18",7225
+5,Numbered,4,"WL24, WL25, WL26, WL27",8910
+6,Numbered,4,"WL36, WL37, WL38, WL40",12275
+7,Numbered,1,WL46,3525
+A,Alphabetical,5,"WL13, WL15, WL19, WL30, WL44",20630
+B,Alphabetical,0,,0
+C,Alphabetical,0,,0
+D,Alphabetical,4,"WL20, WL23, WL31, WL45",10025
+E,Alphabetical,1,WL08,3125
+F,Alphabetical,1,WL32,3705
+G,Alphabetical,3,"WL09, WL16, WL21",8625
+H,Alphabetical,3,"WL12, WL22, WL35",12400
+TOTAL - numbered grid lines,Numbered,,,48510
+TOTAL - alphabetical grid lines,Alphabetical,,,58510
+Walls not on a grid line,Off-grid,15,"WL03, WL04, WL05, WL06, WL07, WL10, WL11, WL28, WL29, WL33, WL34, WL39, WL41, WL42, WL43",22805
