@@ -44,6 +44,9 @@ data/FloorPlan2.pdf        Input floor plan 2
 Approach_and_Results.pdf   Detailed write-up of methodology, verification checks, and visual results
 output/                    Generated CSVs, Excel workbooks, and annotated images
 ```
+## Pipeline Architecture
+
+![Pipeline Architecture](docs/pipeline_architecture.png)
 
 ## How It Works
 
